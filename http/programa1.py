@@ -56,3 +56,5 @@ nuevo_usuario =  {
   }
 
 # POST
+
+# PUT

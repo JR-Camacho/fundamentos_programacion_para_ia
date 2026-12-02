@@ -65,7 +65,7 @@ user_data = {
   },
   "phone": "8294960058",
   "website": None,
-  "company": None
+  "company": None,
 }
 
 users = get_users()
