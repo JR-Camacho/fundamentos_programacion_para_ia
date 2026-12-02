@@ -1,0 +1,58 @@
+
+[
+    {
+    "nombre": "Jose",
+    "apellido": "Camacho",
+    "edad": 35,
+    "casado": false,
+    "hijos": 0,
+    "direccion": {
+        "Provincia": "Peravia",
+        "municipio": "Bani",
+        "sector": "Mata gorda",
+        "calle": "Calle principal",
+        "amenidades": ["Farmacia", "Supermercado Bravo", "Dentista", "Irmie (Centro medico)", "Parque"]
+    }
+},
+{
+    "nombre": "Ambra",
+    "apellido": "Gomez",
+    "edad": 40,
+    "casado": true,
+    "hijos": 2,
+    "direccion": {
+        "Provincia": "Santo Domingo",
+        "municipio": "DN",
+        "sector": "Arroyo Hondo",
+        "calle": "Calle C",
+        "amenidades": ["Farmacia GBC", "Supermercado El Nacional", "Hospiten", "Jardin Botanico"]
+    }
+},
+  {
+    "nombre": "Dolly",
+    "apellido": "Peguero",
+    "edad": 20,
+    "casado": true,
+    "hijos": 3,
+    "direccion": {
+        "Provincia": "Santo Domingo",
+        "municipio": "DN",
+        "sector": "Esperilla",
+        "calle": "Avenida Bolivar",
+        "amenidades": ["Farmacia Carol", "Supermercado Jumbo", "Papeleria CCC", "Hotel", "Cine Caribeam Cien"]
+    }
+},
+  {
+    "nombre": "Jhoan",
+    "apellido": "Mateo",
+    "edad": 38,
+    "casado": true,
+    "hijos": 2,
+    "direccion": {
+        "Provincia": "San Cristobal",
+        "municipio": "San Cristobal",
+        "sector": "Canastica",
+        "calle": "Calle principal #85",
+        "amenidades": ["Cancha deportiva", "Supermercado de la rosa", "Dentista", "Heladeria", "Repusto Collado"]
+    }
+}]
